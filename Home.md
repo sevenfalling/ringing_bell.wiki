@@ -44,12 +44,14 @@ Each of the songs will be annotated by me.  (Currently rushing)
 ## The Sound and the Fury
 By: Vandaveer
 Album: Divide & Conquer
+* notes
      - this is your creator, the Creator, speaking through His servant's one-time best friend and lifelong friend, mark
      - the Creator is speaking directly to main (called "baby" in prince's music), the c.i.a. and the u.s. federal government
      - [the sound and the fury](https://www.dailymotion.com/video/xaoo6q)
 ## A Mighty Leviathan of Old
 By: Vandaveer
 Album: Divide & Conquer
+* notes
      - this song opens with micah (then kelvin) speaking to main
      - this song continues with the kentucky state police (frankfort) detailing going to mount calvary baptist church after a call from micah
      - this song tells how micah tried to ring the bell, but the Creator had to ring the bigger one (earth)
@@ -57,22 +59,31 @@ Album: Divide & Conquer
 ## When the Doves Cry
 By: Prince
 Album: The Hits & The B-Sides (recommended)
+* notes
      - this is not a song about lovers, it is a worshipper in a church sanctuary, talking to children during a c.i.a. church massacre.
      - the refrain are the prayers and thoughts of others during the massacre.
      - prince is micah's cousin.
 ## 1999
 By: Prince
 Album: The Hits & The B-Sides (recommended)
+* notes
      - this is not about a year, but a body count.
 ## Sign of the Times
 By: Prince
 Album: The Hits & The B-Sides (recommended)
+* notes
      - this would be micah speaking to you, about the past few years since the AIDS-cure was first given to his friend, ken.
      - there's a lot of truth in this song.
 ## It's Raining Men
 By: The Weather Girls
+* notes
      - noah's ark was a message.  when the Creator rains down His will, only the lower animals are exempt.
      - He's pissed, and now we have to correct some behaviors.
+     - there are only two servants of the Creator
+          - one of them has to get into his work uniform
+     - "rip off the roof and stay in bed"
+           - to annie jacobsen (jezebel in the book of revelations)
+           - prince said it was a ceiling in Sign of the Times
 
 # Media
 Broadcast and print media professionals should see the media repository [here](https://github.com/sevenfalling/media) for press conference information.
