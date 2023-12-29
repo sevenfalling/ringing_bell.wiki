@@ -22,6 +22,8 @@ This will be the largest quake for the massacre that occurred there.
 
 See: [The Massacre of Mount Calvary Baptist Church](https://github.com/sevenfalling/mount_calvary/wiki)
 
+[When the Doves Cry](https://www.youtube.com/watch?v=UG3VcCAlUgE) - Now you know the real meaning behind the song.
+
 ## The Micah Quake 
 This earthquake’s epicenter will be in Jessamine county, KY. It will signal when His servant micah (born: kelvin eugene williams on March 23, 1977) has started his mission for the Creator. This will be Micah’s 23rd mission on Earth. 
 
@@ -67,6 +69,10 @@ By: Prince
 Album: The Hits & The B-Sides (recommended)
      - this would be micah speaking to you, about the past few years since the AIDS-cure was first given to his friend, ken.
      - there's a lot of truth in this song.
+## It's Raining Men
+By: The Weather Girls
+     - noah's ark was a message.  when the Creator rains down His will, only the lower animals are exempt.
+     - He's pissed, and now we have to correct some behaviors.
 
 # Media
 Broadcast and print media professionals should see the media repository [here](https://github.com/sevenfalling/media) for press conference information.
