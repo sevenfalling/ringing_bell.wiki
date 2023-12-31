@@ -3,11 +3,6 @@ Welcome to the ringing_bell wiki!
 # Earthquakes
 In order of appearance. 
 
-## Engine Start
-In the words of Alan T: "OK everyone, We're gonna start your engines...  Tonight's proceedings will continue in the following fashion.  THIS SIDE and that side.  Your side, may not be the right side." [the music](https://www.youtube.com/watch?v=Bp5zU7krcs8)
-
-Magnitude: Just enough to get your attention.
-
 ## Orr Chapel Quake
 This earthquake’s epicenter will be located  in Sandy Hook, TN (the former unincorporated city near, now neighborhood of Mount Pleasant) in Maury county. The Rogers family farm. 
 
